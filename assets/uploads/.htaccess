@@ -1,0 +1,5 @@
+# Prevent directory listing and script execution in uploaded content.
+Options -Indexes
+<FilesMatch "\.(php[0-9]?|phtml|phar|cgi|pl|py|rb|sh|asp|aspx|jsp)$">
+    Require all denied
+</FilesMatch>

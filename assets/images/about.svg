@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8f8f7"/><stop offset=".55" stop-color="#c9eeec"/><stop offset="1" stop-color="#a8dfe4"/></linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#63c8f2"/><stop offset=".55" stop-color="#247ec2"/><stop offset="1" stop-color="#125a9c"/></linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f4fbfb"/><stop offset="1" stop-color="#c9e4e6"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a45c1d"/><stop offset=".5" stop-color="#e3a04b"/><stop offset="1" stop-color="#9a5519"/></linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8edc6b"/><stop offset="1" stop-color="#2e964d"/></linearGradient>
+    <filter id="ab" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#005b5b" flood-opacity=".2"/></filter>
+    <filter id="ab2" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#005b5b" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="700" height="500" rx="28" fill="url(#abg)"/>
+  <circle cx="590" cy="88" r="130" fill="#fff" opacity=".22"/>
+  <circle cx="96" cy="420" r="120" fill="#fff" opacity=".18"/>
+  <path d="M0 420c96-58 180-55 278 9 94 61 180 56 282-3 50-29 94-37 140-24v98H0z" fill="#fff" opacity=".18"/>
+  <g filter="url(#ab2)">
+    <path d="M354 107c55 20 95 22 138 13v133c0 79-53 133-138 174-85-41-138-95-138-174V120c43 9 83 7 138-13z" fill="url(#shield)"/>
+    <path d="M354 127c44 15 78 18 116 12v114c0 64-43 108-116 144-73-36-116-80-116-144V139c38 6 72 3 116-12z" fill="none" stroke="#8bd6fb" stroke-width="4" opacity=".8"/>
+    <rect x="332" y="195" width="44" height="124" rx="8" fill="#fff"/>
+    <rect x="292" y="235" width="124" height="44" rx="8" fill="#fff"/>
+    <path d="M316 204h16M356 204h16" stroke="#bfe9fa" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#ab)">
+    <rect x="88" y="216" width="122" height="204" rx="24" fill="url(#bottle)"/>
+    <rect x="106" y="186" width="86" height="48" rx="12" fill="#e9f7f7" stroke="#c9e5e6"/>
+    <rect x="106" y="182" width="86" height="18" rx="8" fill="#72c8c2"/>
+    <rect x="100" y="288" width="98" height="102" rx="10" fill="#fff"/>
+    <text x="149" y="316" text-anchor="middle" font-family="Arial" font-size="10" fill="#0b8a84" font-weight="700">MEDICARE</text>
+    <text x="149" y="340" text-anchor="middle" font-family="Arial" font-size="17" fill="#063b5c" font-weight="700">VITAMIN</text>
+    <text x="149" y="360" text-anchor="middle" font-family="Arial" font-size="17" fill="#063b5c" font-weight="700">D3</text>
+    <text x="149" y="380" text-anchor="middle" font-family="Arial" font-size="9" fill="#7b939c">60 Tablets</text>
+  </g>
+  <g filter="url(#ab)">
+    <rect x="194" y="278" width="94" height="146" rx="19" fill="url(#amber)"/>
+    <rect x="208" y="252" width="66" height="36" rx="9" fill="#0c8a86"/>
+    <rect x="204" y="322" width="74" height="74" rx="8" fill="#fff"/>
+    <text x="241" y="346" text-anchor="middle" font-family="Arial" font-size="8" fill="#0b8a84" font-weight="700">OMEGA</text>
+    <text x="241" y="363" text-anchor="middle" font-family="Arial" font-size="13" fill="#063b5c" font-weight="700">FISH OIL</text>
+    <text x="241" y="382" text-anchor="middle" font-family="Arial" font-size="8" fill="#7b939c">Softgels</text>
+  </g>
+  <g transform="translate(492 130)" filter="url(#ab2)">
+    <path d="M0 38C-6 28-43 2-43-22c0-16 12-27 26-27 10 0 18 6 22 15 4-9 12-15 22-15 14 0 26 11 26 27 0 24-37 50-43 60z" fill="#ff6b63"/>
+    <path d="M-28-30c1-8 8-14 15-14 4 0 7 2 10 5-5 1-9 5-10 10-6-2-11-2-15-1z" fill="#fff" opacity=".35"/>
+  </g>
+  <g transform="translate(544 326)">
+    <path d="M0 140c-31-27-55-72-42-112 37 8 58 44 51 83" fill="url(#leaf)"/>
+    <path d="M0 140c27-31 44-78 26-115-32 15-46 53-34 89" fill="#62c778"/>
+    <path d="M0 138c-3-45 0-80 8-108" fill="none" stroke="#2e8e55" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(250 424) rotate(16)" filter="url(#ab2)">
+    <rect x="0" y="0" width="72" height="34" rx="17" fill="#fff"/>
+    <path d="M36 0h19a17 17 0 0 1 0 34H36z" fill="#ff6b63"/>
+  </g>
+  <g transform="translate(366 448) rotate(-14)" filter="url(#ab2)">
+    <rect x="0" y="0" width="62" height="30" rx="15" fill="#fff"/>
+    <path d="M31 0h16a15 15 0 0 1 0 30H31z" fill="#ffc44d"/>
+  </g>
+  <circle cx="462" cy="416" r="14" fill="#ffc44d"/>
+  <circle cx="500" cy="438" r="9" fill="#ff8a7a"/>
+  <circle cx="615" cy="236" r="12" fill="#ffffff" opacity=".5"/>
+</svg>

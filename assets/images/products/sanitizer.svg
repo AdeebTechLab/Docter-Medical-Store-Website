@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs>
+  <linearGradient id="pwhite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dceff0"/></linearGradient>
+  <linearGradient id="pteal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20c2b9"/><stop offset="1" stop-color="#007f7c"/></linearGradient>
+  <linearGradient id="pblue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#59b8f4"/><stop offset="1" stop-color="#1f6fbe"/></linearGradient>
+  <linearGradient id="pred" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff867e"/><stop offset="1" stop-color="#cd222e"/></linearGradient>
+  <linearGradient id="porange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd277"/><stop offset="1" stop-color="#ef8a18"/></linearGradient>
+  <linearGradient id="pyellow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#f2b51e"/></linearGradient>
+  <linearGradient id="pamber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d4a12"/><stop offset=".42" stop-color="#d38a2d"/><stop offset=".6" stop-color="#f5bc6c"/><stop offset="1" stop-color="#955018"/></linearGradient>
+  <linearGradient id="pgreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cdf7d"/><stop offset="1" stop-color="#339a4c"/></linearGradient>
+  <filter id="ps" x="-35%" y="-35%" width="170%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#005b5b" flood-opacity=".18"/></filter>
+  <filter id="psmall" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#005b5b" flood-opacity=".2"/></filter>
+</defs><ellipse cx="300" cy="520" rx="205" ry="26" fill="#d9ecec" opacity=".55"/>
+  <g filter="url(#ps)">
+    <rect x="218" y="212" width="164" height="304" rx="40" fill="url(#pwhite)" stroke="#c7e5e7" stroke-width="3"/>
+    <rect x="244" y="166" width="112" height="52" rx="12" fill="#bfe9e6"/>
+    <rect x="278" y="124" width="44" height="52" rx="10" fill="#009f98"/>
+    <path d="M322 134h58v16h-58z" fill="#007d7a"/>
+    <rect x="238" y="300" width="124" height="146" rx="15" fill="#e6f8f7"/>
+    <text x="300" y="334" text-anchor="middle" font-family="Arial" font-size="13" fill="#0b8a84" font-weight="700" letter-spacing="1">PUREHANDS</text>
+    <text x="300" y="366" text-anchor="middle" font-family="Arial" font-size="22" fill="#063b5c" font-weight="700">HAND</text>
+    <text x="300" y="391" text-anchor="middle" font-family="Arial" font-size="22" fill="#063b5c" font-weight="700">SANITIZER</text>
+    <text x="300" y="423" text-anchor="middle" font-family="Arial" font-size="14" fill="#7b939c">250 ml · 70% Alcohol</text>
+  </g>
+  <circle cx="176" cy="430" r="18" fill="#8fd8d2"/><circle cx="160" cy="468" r="10" fill="#8fd8d2"/>
+</svg>

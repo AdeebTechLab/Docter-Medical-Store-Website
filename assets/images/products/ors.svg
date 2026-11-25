@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs>
+  <linearGradient id="pwhite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dceff0"/></linearGradient>
+  <linearGradient id="pteal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20c2b9"/><stop offset="1" stop-color="#007f7c"/></linearGradient>
+  <linearGradient id="pblue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#59b8f4"/><stop offset="1" stop-color="#1f6fbe"/></linearGradient>
+  <linearGradient id="pred" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff867e"/><stop offset="1" stop-color="#cd222e"/></linearGradient>
+  <linearGradient id="porange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd277"/><stop offset="1" stop-color="#ef8a18"/></linearGradient>
+  <linearGradient id="pyellow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#f2b51e"/></linearGradient>
+  <linearGradient id="pamber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d4a12"/><stop offset=".42" stop-color="#d38a2d"/><stop offset=".6" stop-color="#f5bc6c"/><stop offset="1" stop-color="#955018"/></linearGradient>
+  <linearGradient id="pgreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cdf7d"/><stop offset="1" stop-color="#339a4c"/></linearGradient>
+  <filter id="ps" x="-35%" y="-35%" width="170%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#005b5b" flood-opacity=".18"/></filter>
+  <filter id="psmall" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#005b5b" flood-opacity=".2"/></filter>
+</defs><ellipse cx="300" cy="520" rx="205" ry="26" fill="#d9ecec" opacity=".55"/>
+  <g filter="url(#ps)" transform="rotate(-6 300 300)">
+    <rect x="170" y="160" width="280" height="330" rx="16" fill="url(#pwhite)" stroke="#c8e3e5" stroke-width="3"/>
+    <rect x="170" y="160" width="280" height="76" rx="16" fill="url(#pblue)"/>
+    <text x="310" y="205" text-anchor="middle" font-family="Arial" font-size="24" fill="#fff" font-weight="700">ORS</text>
+    <text x="310" y="272" text-anchor="middle" font-family="Arial" font-size="33" fill="#063b5c" font-weight="700">ELECTROLYTE</text>
+    <text x="310" y="306" text-anchor="middle" font-family="Arial" font-size="22" fill="#4e6877">Rehydration Salts</text>
+    <path d="M270 338c22-25 58-25 80 0" fill="none" stroke="#57b6ea" stroke-width="8" stroke-linecap="round"/>
+    <text x="310" y="396" text-anchor="middle" font-family="Arial" font-size="23" fill="#0b8a84" font-weight="700">10 Sachets</text>
+    <text x="310" y="430" text-anchor="middle" font-family="Arial" font-size="15" fill="#7b939c">WHO formula</text>
+  </g>
+  <path d="M430 448c26-14 43 5 38 28-17 5-33-6-38-28z" fill="#66c77e"/>
+</svg>

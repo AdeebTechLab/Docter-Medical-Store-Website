@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs>
+  <linearGradient id="pwhite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dceff0"/></linearGradient>
+  <linearGradient id="pteal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20c2b9"/><stop offset="1" stop-color="#007f7c"/></linearGradient>
+  <linearGradient id="pblue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#59b8f4"/><stop offset="1" stop-color="#1f6fbe"/></linearGradient>
+  <linearGradient id="pred" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff867e"/><stop offset="1" stop-color="#cd222e"/></linearGradient>
+  <linearGradient id="porange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd277"/><stop offset="1" stop-color="#ef8a18"/></linearGradient>
+  <linearGradient id="pyellow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#f2b51e"/></linearGradient>
+  <linearGradient id="pamber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d4a12"/><stop offset=".42" stop-color="#d38a2d"/><stop offset=".6" stop-color="#f5bc6c"/><stop offset="1" stop-color="#955018"/></linearGradient>
+  <linearGradient id="pgreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cdf7d"/><stop offset="1" stop-color="#339a4c"/></linearGradient>
+  <filter id="ps" x="-35%" y="-35%" width="170%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#005b5b" flood-opacity=".18"/></filter>
+  <filter id="psmall" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#005b5b" flood-opacity=".2"/></filter>
+</defs><ellipse cx="300" cy="520" rx="205" ry="26" fill="#d9ecec" opacity=".55"/>
+  <g filter="url(#ps)">
+    <rect x="196" y="180" width="208" height="340" rx="36" fill="url(#pamber)"/>
+    <rect x="204" y="202" width="45.76" height="282" rx="22.88" fill="#fff" opacity=".2"/>
+    <rect x="229.28" y="110" width="141.44" height="78" rx="17" fill="url(#pteal)"/>
+    <path d="M241.28 118v62M262.56 110v70M295.84000000000003 110v70M329.12 110v70" stroke="#000" stroke-width="3" opacity=".12"/>
+    <rect x="212" y="275.2" width="176" height="190.4" rx="16" fill="#fff"/>
+    <text x="300" y="302.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0b8a84" font-weight="700" letter-spacing="1.4">MEDICARE</text>
+    <text x="300" y="346.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="34" fill="#063b5c" font-weight="700">OMEGA-3</text>
+    <text x="300" y="370.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#0b8a84" font-weight="700">FISH OIL</text>
+    <text x="300" y="411.20000000000005" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#4e6877">100 Softgels</text>
+    <rect x="252" y="431.6" width="96" height="4" rx="2" fill="#0b8a84" opacity=".35"/>
+  </g>
+  <g filter="url(#psmall)">
+    <ellipse cx="447" cy="438" rx="56" ry="40" transform="rotate(-18 447 438)" fill="url(#porange)"/>
+    <ellipse cx="432" cy="424" rx="20" ry="9" transform="rotate(-18 432 424)" fill="#fff2c7" opacity=".8"/>
+    <ellipse cx="468" cy="504" rx="47" ry="34" transform="rotate(12 468 504)" fill="url(#porange)"/>
+    <ellipse cx="458" cy="493" rx="16" ry="7" transform="rotate(12 458 493)" fill="#fff2c7" opacity=".7"/>
+  </g>
+  <path d="M437 330c-13-20-4-38 12-40 12 18 7 32-12 40z" fill="#65c47c"/>
+  <path d="M143 455c-8-45-34-70-73-76 7 41 33 68 73 76z" fill="#63c47d"/>
+</svg>

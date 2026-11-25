@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs>
+  <linearGradient id="pwhite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dceff0"/></linearGradient>
+  <linearGradient id="pteal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20c2b9"/><stop offset="1" stop-color="#007f7c"/></linearGradient>
+  <linearGradient id="pblue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#59b8f4"/><stop offset="1" stop-color="#1f6fbe"/></linearGradient>
+  <linearGradient id="pred" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff867e"/><stop offset="1" stop-color="#cd222e"/></linearGradient>
+  <linearGradient id="porange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd277"/><stop offset="1" stop-color="#ef8a18"/></linearGradient>
+  <linearGradient id="pyellow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#f2b51e"/></linearGradient>
+  <linearGradient id="pamber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d4a12"/><stop offset=".42" stop-color="#d38a2d"/><stop offset=".6" stop-color="#f5bc6c"/><stop offset="1" stop-color="#955018"/></linearGradient>
+  <linearGradient id="pgreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cdf7d"/><stop offset="1" stop-color="#339a4c"/></linearGradient>
+  <filter id="ps" x="-35%" y="-35%" width="170%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#005b5b" flood-opacity=".18"/></filter>
+  <filter id="psmall" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#005b5b" flood-opacity=".2"/></filter>
+</defs><ellipse cx="300" cy="520" rx="205" ry="26" fill="#d9ecec" opacity=".55"/>
+  <g filter="url(#ps)">
+    <rect x="170" y="180" width="260" height="310" rx="16" fill="url(#pgreen)"/>
+    <rect x="170" y="180" width="260" height="76" rx="16" fill="#2f8f48"/>
+    <text x="300" y="225" text-anchor="middle" font-family="Arial" font-size="25" fill="#fff" font-weight="700" letter-spacing="2">GREEN TEA</text>
+    <path d="M300 358c-38-26-50-62-31-90 19 23 32 57 31 90z" fill="#e6ffe1" opacity=".9"/>
+    <path d="M300 358c30-24 40-55 27-80-18 20-29 50-27 80z" fill="#fff" opacity=".7"/>
+    <path d="M300 358v-64" stroke="#2f8f48" stroke-width="4" stroke-linecap="round"/>
+    <text x="300" y="400" text-anchor="middle" font-family="Arial" font-size="20" fill="#fff" font-weight="600">Herbal Harmony</text>
+    <text x="300" y="436" text-anchor="middle" font-family="Arial" font-size="18" fill="#e4ffe4">25 Tea Bags</text>
+  </g>
+  <g filter="url(#psmall)">
+    <ellipse cx="452" cy="477" rx="55" ry="17" fill="#f0f7f6"/>
+    <path d="M414 441h77v36c0 22-17 39-38 39s-39-17-39-39z" fill="#fff" stroke="#cfe4e3" stroke-width="3"/>
+    <path d="M491 450c20-2 28 8 24 20-3 9-12 14-24 13" fill="none" stroke="#cfe4e3" stroke-width="7"/>
+    <path d="M432 426c8-10 17-10 25 0s17 10 25 0" fill="none" stroke="#bfe3df" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

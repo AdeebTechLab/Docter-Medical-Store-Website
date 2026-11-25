@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs>
+  <linearGradient id="pwhite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dceff0"/></linearGradient>
+  <linearGradient id="pteal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20c2b9"/><stop offset="1" stop-color="#007f7c"/></linearGradient>
+  <linearGradient id="pblue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#59b8f4"/><stop offset="1" stop-color="#1f6fbe"/></linearGradient>
+  <linearGradient id="pred" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff867e"/><stop offset="1" stop-color="#cd222e"/></linearGradient>
+  <linearGradient id="porange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd277"/><stop offset="1" stop-color="#ef8a18"/></linearGradient>
+  <linearGradient id="pyellow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#f2b51e"/></linearGradient>
+  <linearGradient id="pamber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d4a12"/><stop offset=".42" stop-color="#d38a2d"/><stop offset=".6" stop-color="#f5bc6c"/><stop offset="1" stop-color="#955018"/></linearGradient>
+  <linearGradient id="pgreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cdf7d"/><stop offset="1" stop-color="#339a4c"/></linearGradient>
+  <filter id="ps" x="-35%" y="-35%" width="170%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#005b5b" flood-opacity=".18"/></filter>
+  <filter id="psmall" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#005b5b" flood-opacity=".2"/></filter>
+</defs><ellipse cx="300" cy="520" rx="205" ry="26" fill="#d9ecec" opacity=".55"/>
+  <g filter="url(#ps)" transform="rotate(-24 300 300)">
+    <rect x="248" y="106" width="104" height="360" rx="52" fill="url(#pwhite)" stroke="#c6e1e4" stroke-width="3"/>
+    <rect x="268" y="146" width="64" height="104" rx="14" fill="#0a4f62"/>
+    <text x="300" y="204" text-anchor="middle" font-family="Arial" font-size="45" fill="#9ef5e9" font-weight="700">36.6</text>
+    <text x="300" y="228" text-anchor="middle" font-family="Arial" font-size="13" fill="#6ed8d1">°C</text>
+    <path d="M280 282h40M280 304h40M280 326h28" stroke="#b9dade" stroke-width="7" stroke-linecap="round"/>
+    <path d="M286 466h28v14a14 14 0 0 1-28 0z" fill="url(#pteal)"/>
+    <circle cx="300" cy="486" r="16" fill="#0b8f8b"/>
+  </g>
+  <circle cx="430" cy="404" r="38" fill="#e6f8f7"/><path d="M414 404c0-9 7-16 16-16s16 7 16 16-7 16-16 16" fill="none" stroke="#009f98" stroke-width="5" stroke-linecap="round"/>
+</svg>

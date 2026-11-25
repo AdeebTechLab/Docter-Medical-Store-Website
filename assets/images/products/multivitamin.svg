@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs>
+  <linearGradient id="pwhite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dceff0"/></linearGradient>
+  <linearGradient id="pteal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20c2b9"/><stop offset="1" stop-color="#007f7c"/></linearGradient>
+  <linearGradient id="pblue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#59b8f4"/><stop offset="1" stop-color="#1f6fbe"/></linearGradient>
+  <linearGradient id="pred" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff867e"/><stop offset="1" stop-color="#cd222e"/></linearGradient>
+  <linearGradient id="porange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd277"/><stop offset="1" stop-color="#ef8a18"/></linearGradient>
+  <linearGradient id="pyellow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#f2b51e"/></linearGradient>
+  <linearGradient id="pamber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d4a12"/><stop offset=".42" stop-color="#d38a2d"/><stop offset=".6" stop-color="#f5bc6c"/><stop offset="1" stop-color="#955018"/></linearGradient>
+  <linearGradient id="pgreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cdf7d"/><stop offset="1" stop-color="#339a4c"/></linearGradient>
+  <filter id="ps" x="-35%" y="-35%" width="170%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#005b5b" flood-opacity=".18"/></filter>
+  <filter id="psmall" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#005b5b" flood-opacity=".2"/></filter>
+</defs><ellipse cx="300" cy="520" rx="205" ry="26" fill="#d9ecec" opacity=".55"/>
+  <g filter="url(#ps)">
+    <rect x="200" y="188" width="204" height="330" rx="36" fill="url(#pamber)"/>
+    <rect x="208" y="210" width="44.88" height="272" rx="22.44" fill="#fff" opacity=".2"/>
+    <rect x="232.64" y="118" width="138.72" height="78" rx="17" fill="url(#porange)"/>
+    <path d="M244.64 126v62M265.28 118v70M297.92 118v70M330.56 118v70" stroke="#000" stroke-width="3" opacity=".12"/>
+    <rect x="216" y="280.4" width="172" height="184.8" rx="16" fill="#fff"/>
+    <text x="302" y="306.8" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#d9820a" font-weight="700" letter-spacing="1.4">MEDICARE</text>
+    <text x="302" y="349.7" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#063b5c" font-weight="700">MULTIVITAMIN</text>
+    <text x="302" y="372.8" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#d9820a" font-weight="700">Daily Formula</text>
+    <text x="302" y="412.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#4e6877">30 Tablets</text>
+    <rect x="254" y="432.2" width="96" height="4" rx="2" fill="#d9820a" opacity=".35"/>
+  </g><g filter="url(#psmall)"><circle cx="440" cy="450" r="42" fill="#ffc95c"/><circle cx="430" cy="440" r="14" fill="#fff" opacity=".5"/><circle cx="470" cy="505" r="30" fill="#ff9e3d"/></g></svg>

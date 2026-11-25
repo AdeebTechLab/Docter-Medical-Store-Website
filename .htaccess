@@ -1,0 +1,7 @@
+# Apache 2.4+ hardening for local/Apache hosting.
+Options -Indexes
+
+# Block dotfiles and files that should never be served directly.
+<FilesMatch "(^\.|\.(sql|md|log|ini|env|bak|old|zip|sh|bat|ps1)$)">
+    Require all denied
+</FilesMatch>

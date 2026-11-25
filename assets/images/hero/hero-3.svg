@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700">
+  <defs>
+    <linearGradient id="h3halo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6f7ff"/><stop offset="1" stop-color="#c7eef4"/></linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bfeaf2"/><stop offset=".45" stop-color="#f4fdfd"/><stop offset="1" stop-color="#a9dfe9"/></linearGradient>
+    <linearGradient id="teddy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd59a"/><stop offset="1" stop-color="#d99b58"/></linearGradient>
+    <filter id="h3shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#005b5b" flood-opacity=".17"/></filter>
+  </defs>
+  <circle cx="375" cy="350" r="300" fill="url(#h3halo)" opacity=".8"/>
+  <g filter="url(#h3shadow)">
+    <rect x="290" y="190" width="220" height="410" rx="52" fill="url(#bottle)"/>
+    <rect x="304" y="206" width="66" height="250" rx="33" fill="#fff" opacity=".38"/>
+    <rect x="314" y="158" width="172" height="66" rx="26" fill="#f4b24d"/>
+    <rect x="334" y="140" width="132" height="42" rx="21" fill="#ffcf7a"/>
+    <path d="M400 140c6-38 23-58 50-68 5 28-7 52-34 68z" fill="#ffd6a0" stroke="#e7a64e" stroke-width="3"/>
+    <path d="M400 123c17-8 35-9 54-3" fill="none" stroke="#e7a64e" stroke-width="4" stroke-linecap="round"/>
+    <rect x="292" y="320" width="216" height="190" rx="18" fill="#effbfb" opacity=".55"/>
+    <text x="400" y="365" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#0b8a84" font-weight="700" letter-spacing="1">TINYCARE</text>
+    <text x="400" y="404" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="31" fill="#063b5c" font-weight="700">BABY BOTTLE</text>
+    <text x="400" y="435" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4e6877">250 ml · BPA Free</text>
+    <path d="M314 470h172M314 486h122M314 502h150" stroke="#bfe2e6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#h3shadow)">
+    <circle cx="204" cy="492" r="53" fill="url(#teddy)"/>
+    <circle cx="168" cy="450" r="18" fill="#e6ad6b"/><circle cx="240" cy="450" r="18" fill="#e6ad6b"/>
+    <circle cx="185" cy="487" r="6" fill="#593a24"/><circle cx="222" cy="487" r="6" fill="#593a24"/>
+    <ellipse cx="204" cy="510" rx="17" ry="13" fill="#ffe2bb"/>
+    <path d="M197 507c4 5 10 5 14 0" fill="none" stroke="#8c5c36" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="204" cy="553" r="69" fill="url(#teddy)"/>
+    <circle cx="150" cy="622" r="33" fill="#f0b874"/><circle cx="258" cy="622" r="33" fill="#f0b874"/>
+    <path d="M168 596c20-18 52-18 72 0" fill="none" stroke="#c98a4f" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#h3shadow)">
+    <circle cx="556" cy="554" r="49" fill="#ffd3ca"/>
+    <circle cx="556" cy="554" r="33" fill="#fff"/>
+    <circle cx="556" cy="554" r="18" fill="#ffb4a6"/>
+    <rect x="539" y="499" width="34" height="30" rx="15" fill="#ffb4a6"/>
+  </g>
+  <path d="M131 620c-15-61-49-93-96-101 16 56 48 92 96 101z" fill="#60c689"/>
+  <path d="M612 609c13-52 45-84 92-95-16 52-46 85-92 95z" fill="#6fce8e"/>
+  <circle cx="605" cy="254" r="12" fill="#ffd166"/>
+  <circle cx="158" cy="277" r="10" fill="#68c7be"/>
+  <path d="M549 253c9-9 21-9 30 0M606 253c9-9 21-9 30 0" fill="none" stroke="#8dd9dc" stroke-width="4" stroke-linecap="round"/>
+</svg>

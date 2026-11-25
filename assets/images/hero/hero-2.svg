@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700">
+  <defs>
+    <linearGradient id="h2halo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff8ef"/><stop offset="1" stop-color="#b7eadb"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b4a13"/><stop offset=".42" stop-color="#d28a2f"/><stop offset=".58" stop-color="#f2b45e"/><stop offset="1" stop-color="#925019"/></linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#006d78"/><stop offset=".5" stop-color="#12aab2"/><stop offset="1" stop-color="#00606a"/></linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e7f5f4"/></linearGradient>
+    <linearGradient id="gel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd979"/><stop offset="1" stop-color="#ee9e19"/></linearGradient>
+    <filter id="h2shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#005b5b" flood-opacity=".18"/></filter>
+  </defs>
+  <circle cx="370" cy="350" r="300" fill="url(#h2halo)" opacity=".7"/>
+  <g filter="url(#h2shadow)">
+    <rect x="220" y="188" width="230" height="420" rx="38" fill="url(#amber)"/>
+    <rect x="220" y="188" width="230" height="420" rx="38" fill="#fff" opacity=".08"/>
+    <rect x="246" y="150" width="178" height="76" rx="18" fill="url(#cap)"/>
+    <path d="M262 162v50M292 154v58M322 154v58M352 154v58M382 154v58" stroke="#0b7f86" stroke-width="3" opacity=".55"/>
+    <rect x="236" y="292" width="198" height="234" rx="18" fill="url(#label)"/>
+    <path d="M252 310h166" stroke="#8fd3cf" stroke-width="3" stroke-linecap="round"/>
+    <text x="335" y="343" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#0b8a84" font-weight="700" letter-spacing="1">MEDICARE</text>
+    <text x="335" y="382" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="35" fill="#063b5c" font-weight="700">OMEGA-3</text>
+    <text x="335" y="412" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#087e7c" font-weight="600">FISH OIL</text>
+    <path d="M275 435c28-16 56 13 84-2 10-5 20-5 31 0" fill="none" stroke="#f0b23e" stroke-width="5" stroke-linecap="round"/>
+    <text x="335" y="474" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#4e6877">100 Softgels</text>
+    <text x="335" y="500" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#7b939c">EPA 180mg · DHA 120mg</text>
+    <rect x="276" y="514" width="118" height="6" rx="3" fill="#d8ebea"/>
+  </g>
+  <g filter="url(#h2shadow)">
+    <ellipse cx="525" cy="536" rx="53" ry="40" transform="rotate(-18 525 536)" fill="url(#gel)"/>
+    <ellipse cx="512" cy="524" rx="22" ry="10" transform="rotate(-18 512 524)" fill="#fff6d3" opacity=".75"/>
+    <ellipse cx="495" cy="591" rx="46" ry="35" transform="rotate(12 495 591)" fill="url(#gel)"/>
+    <ellipse cx="486" cy="581" rx="18" ry="8" transform="rotate(12 486 581)" fill="#fff6d3" opacity=".7"/>
+  </g>
+  <g>
+    <path d="M143 622c-17-72-54-109-108-116 17 65 54 106 108 116z" fill="#55bf7f"/>
+    <path d="M145 623c-10-49-49-99-91-111" fill="none" stroke="#2e8e55" stroke-width="4" stroke-linecap="round"/>
+    <path d="M584 607c13-59 48-96 104-108-19 58-52 96-104 108z" fill="#6dcc8b"/>
+    <path d="M586 607c17-38 51-81 99-101" fill="none" stroke="#37945c" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="564" cy="259" r="58" fill="#ffb347" opacity=".9"/>
+    <circle cx="564" cy="259" r="49" fill="#ffd27d"/>
+    <path d="M564 210v98M515 259h98M529 223l70 71M599 223l-70 71" stroke="#ffb347" stroke-width="3" opacity=".8"/>
+  </g>
+  <circle cx="178" cy="275" r="15" fill="#ff8a7a"/>
+  <circle cx="208" cy="235" r="9" fill="#ffc24d"/>
+  <circle cx="603" cy="391" r="11" fill="#50c1b8"/>
+</svg>

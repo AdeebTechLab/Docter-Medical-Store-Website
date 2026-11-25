@@ -1,0 +1,40 @@
+# Local database credentials / environment
+.env
+.env.*
+!.env.example
+/config/db.local.php
+
+# Logs, caches and temporary files
+*.log
+/logs/
+/cache/
+/tmp/
+/temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Local backups and exports (keep the intentional database.sql schema export)
+/backup/
+/backups/
+*.bak
+*.old
+*.sql.gz
+*.zip
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime customer uploads: do not commit private customer files
+/assets/uploads/products/*
+!/assets/uploads/products/README.txt
+/assets/uploads/categories/*
+!/assets/uploads/categories/.gitkeep
+/assets/uploads/testimonials/*
+!/assets/uploads/testimonials/README.txt

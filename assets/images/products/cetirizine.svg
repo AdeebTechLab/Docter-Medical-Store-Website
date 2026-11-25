@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs>
+  <linearGradient id="pwhite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dceff0"/></linearGradient>
+  <linearGradient id="pteal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20c2b9"/><stop offset="1" stop-color="#007f7c"/></linearGradient>
+  <linearGradient id="pblue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#59b8f4"/><stop offset="1" stop-color="#1f6fbe"/></linearGradient>
+  <linearGradient id="pred" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff867e"/><stop offset="1" stop-color="#cd222e"/></linearGradient>
+  <linearGradient id="porange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd277"/><stop offset="1" stop-color="#ef8a18"/></linearGradient>
+  <linearGradient id="pyellow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#f2b51e"/></linearGradient>
+  <linearGradient id="pamber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d4a12"/><stop offset=".42" stop-color="#d38a2d"/><stop offset=".6" stop-color="#f5bc6c"/><stop offset="1" stop-color="#955018"/></linearGradient>
+  <linearGradient id="pgreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cdf7d"/><stop offset="1" stop-color="#339a4c"/></linearGradient>
+  <filter id="ps" x="-35%" y="-35%" width="170%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#005b5b" flood-opacity=".18"/></filter>
+  <filter id="psmall" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#005b5b" flood-opacity=".2"/></filter>
+</defs><ellipse cx="300" cy="520" rx="205" ry="26" fill="#d9ecec" opacity=".55"/>
+  <g filter="url(#ps)">
+    <path d="M440 214l44-24v240l-44 24z" fill="#b9d3e4" opacity=".9"/>
+    <path d="M168 168l44-25h264l-44 25z" fill="#e1f0fa"/>
+    <rect x="160" y="200" width="280" height="250" rx="10" fill="url(#pwhite)"/>
+    <rect x="174" y="216" width="252" height="218" rx="5" fill="#fff" opacity=".13"/>
+    <text x="300" y="268" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#2b7fd4" font-weight="700" letter-spacing="1.5">MEDICARE</text>
+    <text x="300" y="328" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="36" fill="#063b5c" font-weight="700">Cetirizine</text>
+    <text x="300" y="370" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#2b7fd4" font-weight="700">10 mg</text>
+    <path d="M184 338c116 -30 140 30 232 0v72H184z" fill="#2b7fd4" opacity=".13"/>
+    <text x="300" y="384" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#4e6877">10 Tablets</text>
+    <rect x="245" y="404" width="110" height="4" rx="2" fill="#2b7fd4" opacity=".4"/>
+  </g>
+  <g filter="url(#psmall)" transform="translate(428 360)">
+    <rect x="0" y="0" width="118" height="154" rx="14" fill="#fff" stroke="#cfe0e6" stroke-width="3"/>
+    <ellipse cx="59" cy="44" rx="26" ry="15" fill="url(#pblue)" opacity=".9"/>
+    <ellipse cx="59" cy="86" rx="26" ry="15" fill="url(#pblue)" opacity=".9"/>
+    <ellipse cx="59" cy="128" rx="26" ry="15" fill="url(#pblue)" opacity=".9"/>
+  </g>
+  <circle cx="154" cy="470" r="14" fill="#4ab0e8" opacity=".75"/>
+</svg>
