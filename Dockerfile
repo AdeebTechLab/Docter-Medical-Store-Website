@@ -11,6 +11,19 @@ RUN apt-get update && apt-get install -y \
     && a2enmod rewrite \
     && rm -rf /var/lib/apt/lists/*
 
+# Copy the actual website into Apache's document root
+COPY . /var/www/html/
+
+# Configure Apache to serve PHP and website files
+RUN printf '<Directory /var/www/html>\n\
+    Options FollowSymLinks\n\
+    AllowOverride All\n\
+    Require all granted\n\
+</Directory>\n' > /etc/apache2/conf-available/website.conf \
+    && a2enconf website \
+    && chown -R www-data:www-data /var/www/html
+
+# Render uses port 10000 by default
 ENV PORT=10000
 
 RUN sed -i 's/Listen 80/Listen 10000/' /etc/apache2/ports.conf \
