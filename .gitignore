@@ -1,8 +1,19 @@
+
+# ==========================================
+# ADEEB MEDICAL STORE - GITIGNORE
+# ==========================================
+
 # Local database credentials / environment
 .env
 .env.*
 !.env.example
 /config/db.local.php
+
+# Private credentials and certificates
+*.pem
+*.key
+*.p12
+*.pfx
 
 # Logs, caches and temporary files
 *.log
@@ -16,13 +27,17 @@
 *.swo
 *~
 
-# Local backups and exports (keep the intentional database.sql schema export)
+# Local backups and database exports
 /backup/
 /backups/
 *.bak
 *.old
 *.sql.gz
+*.dump
 *.zip
+
+# Keep intentional database schema export
+!database.sql
 
 # IDE / OS files
 .vscode/
@@ -31,10 +46,19 @@
 Thumbs.db
 desktop.ini
 
-# Runtime customer uploads: do not commit private customer files
+# Runtime customer uploads
+# Product images
 /assets/uploads/products/*
 !/assets/uploads/products/README.txt
+
+# Category images
 /assets/uploads/categories/*
 !/assets/uploads/categories/.gitkeep
+
+# Testimonial images
 /assets/uploads/testimonials/*
 !/assets/uploads/testimonials/README.txt
+
+# Temporary diagnostic files
+/test-connection.php
+/phpinfo.php
