@@ -3,8 +3,10 @@
 
 /**
  * Adeeb Medical Store
- * Secure PDO connection to Enzonic hosted MySQL.
+ * Secure PDO connection for XAMPP and Render.
  */
+
+$isWindows = PHP_OS_FAMILY === 'Windows';
 
 $mcDbConfig = [
     'host' => getenv('MEDICARE_DB_HOST') ?: 'localhost',
@@ -15,9 +17,15 @@ $mcDbConfig = [
     'pass' => getenv('MEDICARE_DB_PASS') !== false
         ? (string) getenv('MEDICARE_DB_PASS')
         : '',
+    'port' => getenv('MEDICARE_DB_PORT') ?: '3306',
+    'ssl_ca' => getenv('MEDICARE_DB_SSL_CA') ?: (
+        $isWindows
+            ? 'C:/xampp/apache/bin/curl-ca-bundle.crt'
+            : '/etc/ssl/certs/ca-certificates.crt'
+    ),
 ];
 
-// Load private database configuration
+// Load private local configuration (not committed to Git).
 $mcLocalConfig = __DIR__ . '/db.local.php';
 
 if (is_file($mcLocalConfig)) {
@@ -31,17 +39,15 @@ if (is_file($mcLocalConfig)) {
     }
 }
 
-// Define database constants
 define('DB_HOST', (string) $mcDbConfig['host']);
 define('DB_NAME', (string) $mcDbConfig['name']);
 define('DB_USER', (string) $mcDbConfig['user']);
 define('DB_PASS', (string) $mcDbConfig['pass']);
+define('DB_PORT', (string) $mcDbConfig['port']);
+define('DB_SSL_CA', (string) $mcDbConfig['ssl_ca']);
 
-unset($mcDbConfig, $mcLocalConfig, $mcLocalValues);
+unset($mcDbConfig, $mcLocalConfig, $mcLocalValues, $isWindows);
 
-/**
- * Get database connection.
- */
 function db(): PDO
 {
     static $pdo = null;
@@ -49,7 +55,7 @@ function db(): PDO
     if ($pdo === null) {
 
         $dsn = 'mysql:host=' . DB_HOST
-             . ';port=3306'
+             . ';port=' . DB_PORT
              . ';dbname=' . DB_NAME
              . ';charset=utf8mb4';
 
@@ -58,15 +64,11 @@ function db(): PDO
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
             PDO::ATTR_EMULATE_PREPARES => false,
 
-            // Enzonic TLS configuration
-            PDO::MYSQL_ATTR_SSL_CA =>
-                'C:/xampp/apache/bin/curl-ca-bundle.crt',
-
+            PDO::MYSQL_ATTR_SSL_CA => DB_SSL_CA,
             PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => true,
         ];
 
         try {
-
             $pdo = new PDO(
                 $dsn,
                 DB_USER,
