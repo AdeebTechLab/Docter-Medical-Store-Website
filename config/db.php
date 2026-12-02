@@ -1,13 +1,5 @@
-
 <?php
-
-/**
- * Adeeb Medical Store
- * Secure PDO connection for XAMPP and Render.
- */
-
 $isWindows = PHP_OS_FAMILY === 'Windows';
-
 $mcDbConfig = [
     'host' => getenv('MEDICARE_DB_HOST') ?: 'localhost',
     'name' => getenv('MEDICARE_DB_NAME') ?: 'medicare_db',
