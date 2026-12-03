@@ -4437,3 +4437,90 @@ body {
     padding: 1.25rem;
   }
 }
+
+/* =====================================================================
+   ADEEB HOMEPAGE POLISH - consistent section rhythm and separation
+   Scoped to the homepage; existing components and palette are preserved.
+   ===================================================================== */
+.home-page .hero-section {
+  margin-bottom: 0;
+}
+
+.home-page .category-panel {
+  position: relative;
+  z-index: 1;
+  margin-top: clamp(1.25rem, 3vw, 2rem);
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+  padding-top: 0;
+}
+
+.home-page .category-panel .panel-card {
+  padding: clamp(1.15rem, 2.4vw, 1.8rem);
+  border-radius: 22px;
+  background: #fff;
+}
+
+.home-page .home-section + .home-section {
+  border-top: 1px solid rgba(7, 50, 77, .035);
+}
+
+.home-page .home-section > .container {
+  position: relative;
+}
+
+.home-page .section-head {
+  max-width: 100%;
+}
+
+.home-page .section-sub {
+  max-width: 680px;
+  line-height: 1.7;
+}
+
+.home-page .home-featured,
+.home-page .home-services,
+.home-page .home-contact {
+  background-color: #fff;
+}
+
+.home-page .home-latest,
+.home-page .home-testimonials {
+  background: linear-gradient(180deg, #f3faf9 0%, #edf7f6 100%);
+}
+
+.home-page .home-section .product-card {
+  overflow: hidden;
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+
+.home-page .home-section .product-card:hover {
+  border-color: rgba(12, 148, 140, .24);
+}
+
+.home-page .home-contact .section-head,
+.home-page .home-about .section-head {
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+@media (max-width: 767.98px) {
+  .home-page .category-panel {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .home-page .category-panel .panel-card {
+    padding: 1rem;
+    border-radius: 18px;
+  }
+
+  .home-page .home-section {
+    padding-top: clamp(2.25rem, 7vw, 3rem);
+    padding-bottom: clamp(2.25rem, 7vw, 3rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page .home-section .product-card {
+    transition: none;
+  }
+}

@@ -11,9 +11,15 @@ require_once __DIR__ . '/includes/functions.php';
 admin_no_cache();
 
 /* Already signed in? Go straight to the dashboard. */
-if (!empty($_SESSION['admin_id'])) {
-    header('Location: ' . admin_url('index.php'));
-    exit;
+if (!empty($_SESSION['admin_id']) && is_numeric($_SESSION['admin_id'])) {
+    $existing = db()->prepare('SELECT is_active FROM admins WHERE admin_id = ? LIMIT 1');
+    $existing->execute([(int)$_SESSION['admin_id']]);
+    if ((int)$existing->fetchColumn() === 1) {
+        header('Location: ' . admin_url('index.php'));
+        exit;
+    }
+    unset($_SESSION['admin_id'], $_SESSION['admin_name'], $_SESSION['admin_email'], $_SESSION['admin_role']);
+    session_regenerate_id(true);
 }
 
 $errors = [];

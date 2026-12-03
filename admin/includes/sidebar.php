@@ -1,4 +1,8 @@
 <?php
+if (!defined('ADMIN_AUTHENTICATED_AREA')) {
+    http_response_code(404);
+    exit;
+}
 /**
  * File:   medicare/admin/includes/sidebar.php
  * Role:   Fixed admin navigation. Set $adminActive on each page to highlight a link.

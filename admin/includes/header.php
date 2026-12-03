@@ -1,4 +1,8 @@
 <?php
+if (!defined('ADMIN_AUTHENTICATED_AREA')) {
+    http_response_code(404);
+    exit;
+}
 /**
  * File:   medicare/admin/includes/header.php
  * Role:   Opening HTML, sidebar and top bar for every admin page.

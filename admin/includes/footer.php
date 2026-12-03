@@ -1,4 +1,8 @@
 <?php
+if (!defined('ADMIN_AUTHENTICATED_AREA')) {
+    http_response_code(404);
+    exit;
+}
 /**
  * File:   medicare/admin/includes/footer.php
  * Role:   Closes the admin layout and loads shared scripts.

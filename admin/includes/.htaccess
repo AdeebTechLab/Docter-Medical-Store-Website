@@ -1,0 +1,3 @@
+# Admin include files are executable only through their parent controller.
+# Apache blocks direct HTTP requests while PHP include/require remains available.
+Require all denied

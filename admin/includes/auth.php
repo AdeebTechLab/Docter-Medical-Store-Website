@@ -6,13 +6,16 @@
  */
 
 require_once __DIR__ . '/../../includes/init.php';
+if (!defined('ADMIN_AUTHENTICATED_AREA')) {
+    define('ADMIN_AUTHENTICATED_AREA', true);
+}
 require_once __DIR__ . '/functions.php';
 
 /* Never let a browser cache a protected admin page. */
 admin_no_cache();
 
 /* Not logged in? Send to the admin login page and remember where to return. */
-if (empty($_SESSION['admin_id'])) {
+if (empty($_SESSION['admin_id']) || !is_numeric($_SESSION['admin_id']) || (int)$_SESSION['admin_id'] < 1) {
     $_SESSION['admin_intended'] = $_SERVER['REQUEST_URI'] ?? admin_url('index.php');
     header('Location: ' . admin_url('login.php'));
     exit;
