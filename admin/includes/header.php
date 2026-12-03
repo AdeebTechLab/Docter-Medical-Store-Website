@@ -4,6 +4,11 @@
  * Role:   Opening HTML, sidebar and top bar for every admin page.
  * Needs:  auth.php loaded already. Optional: $adminTitle, $adminSubtitle, $adminActive.
  */
+if (!isset($admin) || !is_array($admin)) {
+    http_response_code(403);
+    exit('Forbidden.');
+}
+
 $adminTitle    = $adminTitle ?? 'Dashboard';
 $adminSubtitle = $adminSubtitle ?? '';
 $adminActive   = $adminActive ?? 'index';

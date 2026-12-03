@@ -32,6 +32,20 @@ function admin_take_flashes(): array
 }
 
 /* -------------------------------------------------------------- security */
+/**
+ * Prevent browsers and shared caches from storing authenticated admin pages.
+ * This is what keeps the Back button from revealing a dashboard after logout.
+ */
+function admin_no_cache(): void
+{
+    if (headers_sent()) {
+        return;
+    }
+    header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
+    header('Pragma: no-cache');
+    header('Expires: Sat, 01 Jan 2000 00:00:00 GMT');
+}
+
 /** Reject anything that is not a POST request. */
 function admin_require_post(): void
 {

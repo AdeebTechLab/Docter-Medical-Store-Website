@@ -3,6 +3,10 @@
  * File:   medicare/admin/includes/footer.php
  * Role:   Closes the admin layout and loads shared scripts.
  */
+if (!isset($admin) || !is_array($admin)) {
+    http_response_code(403);
+    exit('Forbidden.');
+}
 ?>
         </main>
 
@@ -29,5 +33,14 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
 <script src="<?= e(asset('js/admin.js')) ?>"></script>
+<script>
+/* If the browser restores this page from its back-forward cache after logout,
+   force a server round-trip so the centralized auth guard can run again. */
+window.addEventListener('pageshow', function (event) {
+    if (event.persisted) {
+        window.location.reload();
+    }
+});
+</script>
 </body>
 </html>

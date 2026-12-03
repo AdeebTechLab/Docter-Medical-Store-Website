@@ -7,6 +7,9 @@
 require_once __DIR__ . '/../includes/init.php';
 require_once __DIR__ . '/includes/functions.php';
 
+/* Login pages must never be served from cache. */
+admin_no_cache();
+
 /* Already signed in? Go straight to the dashboard. */
 if (!empty($_SESSION['admin_id'])) {
     header('Location: ' . admin_url('index.php'));
@@ -81,6 +84,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $flashes = admin_take_flashes();
+if (isset($_GET['logged_out'])) {
+    array_unshift($flashes, ['type' => 'success', 'message' => 'You have been logged out safely.']);
+}
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -160,10 +166,6 @@ $flashes = admin_take_flashes();
             </button>
         </form>
 
-        <div class="login-hint">
-            <i class="fa-solid fa-circle-info me-1"></i>
-            Use the admin account imported from <code>database.sql</code>. Change the password after your first login.
-        </div>
         <a href="<?= e(url('index.php')) ?>" class="login-back"><i class="fa-solid fa-arrow-left me-1"></i> Back to Adeeb Medical Store</a>
     </div>
 </div>

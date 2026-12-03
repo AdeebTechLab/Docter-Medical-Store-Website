@@ -46,7 +46,7 @@ function nav_group_active(array $slugs, string $page, string $cat): bool
     <link rel="stylesheet" href="<?= e(asset('css/style.css')) ?>">
     <link rel="stylesheet" href="<?= e(asset('css/pages.css')) ?>">
 </head>
-<body>
+<body class="<?= e($bodyClass ?? '') ?>">
 
 <!-- ===================== 1. TOP ANNOUNCEMENT BAR ===================== -->
 <div class="topbar">

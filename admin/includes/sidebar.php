@@ -3,6 +3,11 @@
  * File:   medicare/admin/includes/sidebar.php
  * Role:   Fixed admin navigation. Set $adminActive on each page to highlight a link.
  */
+if (!isset($admin) || !is_array($admin)) {
+    http_response_code(403);
+    exit('Forbidden.');
+}
+
 $adminActive = $adminActive ?? 'index';
 $nav = [
     'main' => [

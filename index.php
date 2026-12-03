@@ -10,6 +10,7 @@
 require_once __DIR__ . '/includes/init.php';
 
 $pageTitle    = 'Home';
+$bodyClass    = 'home-page';
 $slides       = get_hero_slides();
 $categories   = get_categories();
 $featured     = get_featured_products(HOME_FEATURED_LIMIT);
@@ -145,11 +146,14 @@ require_once __DIR__ . '/includes/header.php';
 </section>
 
 <!-- ===================== 6. FEATURED PRODUCTS ===================== -->
-<section class="section-pad">
+<section class="home-section home-featured">
     <div class="container">
-        <div class="section-title">
-            <h2>Featured Products</h2>
-            <a href="<?= e(url('products.php?featured=1')) ?>" class="view-all d-none d-sm-inline">View All <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="section-head">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <a href="<?= e(url('products.php?featured=1')) ?>" class="view-all d-none d-sm-inline">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <p class="section-sub">Hand-picked healthcare essentials trusted by our customers.</p>
         </div>
         <?php if ($featured): ?>
             <div class="row g-4">
@@ -164,11 +168,14 @@ require_once __DIR__ . '/includes/header.php';
 </section>
 
 <!-- ===================== 6b. LATEST PRODUCTS ===================== -->
-<section class="section-pad pt-0">
+<section class="home-section home-latest">
     <div class="container">
-        <div class="section-title">
-            <h2>Latest Products</h2>
-            <a href="<?= e(url('products.php')) ?>" class="view-all d-none d-sm-inline">View All <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="section-head">
+            <div class="section-title">
+                <h2>Latest Products</h2>
+                <a href="<?= e(url('products.php')) ?>" class="view-all d-none d-sm-inline">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <p class="section-sub">Fresh arrivals and newly stocked wellness products for your family.</p>
         </div>
         <?php if ($latest): ?>
             <div class="row g-4">
@@ -183,42 +190,50 @@ require_once __DIR__ . '/includes/header.php';
 </section>
 
 <!-- ===================== 7. BENEFITS & SERVICES ===================== -->
-<section class="container pb-2">
-    <div class="services-strip">
-        <div class="row g-2">
-            <div class="col-6 col-lg-3 service-col">
-                <div class="service-item">
-                    <i class="fa-solid fa-truck-fast"></i>
-                    <div>
-                        <h6>Free Delivery</h6>
-                        <p>On orders above <?= e(money($freeFrom)) ?></p>
+<section class="home-section home-services">
+    <div class="container">
+        <div class="section-head">
+            <div class="section-title">
+                <h2>Why Shop With Us</h2>
+            </div>
+            <p class="section-sub">Reliable service and genuine products at every step of your order.</p>
+        </div>
+        <div class="services-strip">
+            <div class="row g-2">
+                <div class="col-6 col-lg-3 service-col">
+                    <div class="service-item">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <div>
+                            <h6>Free Delivery</h6>
+                            <p>On orders above <?= e(money($freeFrom)) ?></p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="col-6 col-lg-3 service-col">
-                <div class="service-item">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    <div>
-                        <h6>Secure Payments</h6>
-                        <p>Your transactions are safe</p>
+                <div class="col-6 col-lg-3 service-col">
+                    <div class="service-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div>
+                            <h6>Secure Payments</h6>
+                            <p>Your transactions are safe</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="col-6 col-lg-3 service-col">
-                <div class="service-item">
-                    <i class="fa-solid fa-headset"></i>
-                    <div>
-                        <h6>Expert Support</h6>
-                        <p>We're here to help</p>
+                <div class="col-6 col-lg-3 service-col">
+                    <div class="service-item">
+                        <i class="fa-solid fa-headset"></i>
+                        <div>
+                            <h6>Expert Support</h6>
+                            <p>We're here to help</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="col-6 col-lg-3 service-col">
-                <div class="service-item">
-                    <i class="fa-solid fa-arrows-rotate"></i>
-                    <div>
-                        <h6>Easy Returns</h6>
-                        <p>Hassle-free returns</p>
+                <div class="col-6 col-lg-3 service-col">
+                    <div class="service-item">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                        <div>
+                            <h6>Easy Returns</h6>
+                            <p>Hassle-free returns</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -227,8 +242,9 @@ require_once __DIR__ . '/includes/header.php';
 </section>
 
 <!-- ===================== 8. ABOUT ADEEB MEDICAL STORE ===================== -->
-<section class="section-pad" id="about">
+<section class="home-section home-about" id="about">
     <div class="container">
+        <div class="about-panel">
         <div class="row align-items-center g-4">
             <div class="col-lg-4">
                 <div class="about-img">
@@ -256,14 +272,18 @@ require_once __DIR__ . '/includes/header.php';
                 </ul>
             </div>
         </div>
+        </div>
     </div>
 </section>
 
 <!-- ===================== 9. CUSTOMER TESTIMONIALS ===================== -->
-<section class="section-pad pt-0">
+<section class="home-section home-testimonials">
     <div class="container">
-        <div class="section-title">
-            <h2>What Our Customers Say</h2>
+        <div class="section-head">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+            </div>
+            <p class="section-sub">Real feedback from customers who trust us with their everyday health needs.</p>
         </div>
         <?php if ($testimonials): ?>
             <div class="testi-wrap">
@@ -292,34 +312,37 @@ require_once __DIR__ . '/includes/header.php';
 </section>
 
 <!-- ===================== 10. CONTACT US ===================== -->
-<section class="section-pad" id="contact">
+<section class="home-section home-contact" id="contact">
     <div class="container">
-        <div class="section-title">
-            <h2>Contact Us</h2>
+        <div class="section-head">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+            </div>
+            <p class="section-sub">Have a question about products or your order? Our team is ready to help.</p>
         </div>
         <div class="row g-4">
             <div class="col-lg-5">
-                <div class="home-contact-info p-4 rounded-4 h-100" style="background:linear-gradient(135deg,#e6f8f7,#cfeeec);">
-                    <h4 class="mb-3" style="color:var(--teal-dark,#0a6e68);">Get in Touch</h4>
+                <div class="home-contact-info h-100">
+                    <h4 class="mb-3">Get in Touch</h4>
                     <p class="mb-4">Have a question about products or your order? Reach out and our team will respond promptly.</p>
                     <ul class="list-unstyled mb-0">
                         <li class="d-flex align-items-start gap-3 mb-3">
-                            <i class="fa-solid fa-phone mt-1" style="color:var(--teal,#0c948c);"></i>
+                            <i class="fa-solid fa-phone mt-1"></i>
                             <div><strong>Phone</strong><br><a href="tel:<?= e(preg_replace('/[^+\d]/', '', $storePhone)) ?>"><?= e($storePhone) ?></a></div>
                         </li>
                         <li class="d-flex align-items-start gap-3 mb-3">
-                            <i class="fa-solid fa-envelope mt-1" style="color:var(--teal,#0c948c);"></i>
+                            <i class="fa-solid fa-envelope mt-1"></i>
                             <div><strong>Email</strong><br><a href="mailto:<?= e($storeEmail) ?>"><?= e($storeEmail) ?></a></div>
                         </li>
                         <li class="d-flex align-items-start gap-3">
-                            <i class="fa-solid fa-location-dot mt-1" style="color:var(--teal,#0c948c);"></i>
+                            <i class="fa-solid fa-location-dot mt-1"></i>
                             <div><strong>Address</strong><br><?= e($storeAddress) ?></div>
                         </li>
                     </ul>
                 </div>
             </div>
             <div class="col-lg-7">
-                <div class="home-contact-form p-4 rounded-4 border bg-white h-100 shadow-sm">
+                <div class="home-contact-form h-100">
                     <h4 class="mb-3">Send a Message</h4>
                     <form action="<?= e(url('contact.php')) ?>" method="post" class="row g-3">
                         <input type="hidden" name="csrf_token" value="<?= e(csrf_token()) ?>">

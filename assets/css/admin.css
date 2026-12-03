@@ -556,11 +556,6 @@ a.stat-card:focus-visible { outline: 3px solid rgba(12, 148, 140, .35); outline-
 .admin-login-form .btn-mc { width: 100%; padding: 11px; font-size: .86rem; margin-top: 4px; }
 .login-back { display: block; text-align: center; margin-top: 18px; font-size: .76rem; color: var(--mc-muted); }
 .login-back:hover { color: var(--mc-teal); }
-.login-hint {
-    margin-top: 16px; padding: 9px 12px; border-radius: 10px;
-    background: #f2fbfa; border: 1px dashed #c8e8e4;
-    font-size: .71rem; color: #55747d;
-}
 
 /* ------------------------------------------------------------ responsive */
 .admin-overlay { display: none; }
